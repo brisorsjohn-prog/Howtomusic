@@ -63,4 +63,3 @@ jobs:
           name: howtomusic-debug-apk
           path: ${{ env.PROJECT }}/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
-          
